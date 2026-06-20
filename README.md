@@ -57,13 +57,7 @@ Linux/Mac:
 
 ```bash
 source venv/bin/activate
-```
 
-4. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
 
 ---
 
